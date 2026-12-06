@@ -1,4 +1,4 @@
-Laptop
-Mobile
-Headphone
-Keyboard
+Laptop - $1000
+Mobile - $700
+Headphone - $100
+Keyboard - $50
